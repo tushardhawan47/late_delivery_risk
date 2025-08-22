@@ -1,0 +1,6 @@
+type,days_for_shipment_scheduled,shipping_mode,order_item_quantity,benefit_per_order,sales_per_customer,order_item_discount_rate,product_price,market,customer_segment,department_name,order_region
+C,2,Standard Class,3,25.5,250,0.1,80,Europe,Consumer,Furniture,West
+C,4,Second Class,1,10.0,100,0.05,60,LATAM,Corporate,Office Supplies,South
+C,1,First Class,2,50.0,400,0.2,120,US,Home Office,Technology,East
+C,3,Standard Class,5,15.0,180,0.15,90,Europe,Consumer,Office Supplies,Central
+C,7,Standard Class,10,30.0,300,0.05,70,APAC,Corporate,Furniture,West
